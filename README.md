@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey there 👋
 
 My name is Karoliina and I'm a programming student at Hive Helsinki.
 
